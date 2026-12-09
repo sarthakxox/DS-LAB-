@@ -18,4 +18,4 @@ while(front<rear)
 cout<<"Token number:"<<token[front]<<endl;
 front++;
 }
-return 0;
+return 0;.
